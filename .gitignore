@@ -1,0 +1,10 @@
+# Python
+ai-service/venv/
+*.pyc
+__pycache__/
+
+# Node
+functions/node_modules/
+
+# OS stuff
+.DS_Store
